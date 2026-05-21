@@ -1,0 +1,3 @@
+function validerFormulaire(){
+    return true;
+}
